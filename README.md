@@ -1,6 +1,6 @@
 # MFT Practices
 
-A collection of university course exercises and practical assignments covering front-end web development.
+A collection of practical exercises and assignments completed throughout a front-end development course.
 
 ## Technologies
 
